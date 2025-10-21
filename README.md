@@ -220,6 +220,3 @@ curl '[https://hng-analyzer.samayo.com.ng/strings/A%20man%2C%20a%20plan%2C%20a%2
 **Full Name:** samuel Ayomide
 **Email:** [samayo.dev@gmail.com](mailto:samayo.dev@gmail.com)
 **Stack:** PHP
-
-```
-```

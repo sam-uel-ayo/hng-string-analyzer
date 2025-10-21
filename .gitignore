@@ -1,0 +1,15 @@
+# User-generated data
+/app/data/
+
+# Composer dependencies
+/vendor/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor-specific files
+.vscode/
+.idea/
+*.swp
+*.swo

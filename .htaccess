@@ -1,0 +1,8 @@
+Options -Indexes
+RewriteEngine On
+RewriteBase /
+
+# Send all requests that are NOT existing files/directories to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ index.php [L,QSA]
